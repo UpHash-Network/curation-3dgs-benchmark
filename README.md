@@ -6,6 +6,7 @@ Casual Video?"* (Oshio et al., SA Posters '26, Kuala Lumpur).
 
 [**Paper (3-page abstract, PDF)**](paper.pdf) ·
 [**Project page**](https://uphash-network.github.io/curation-3dgs-benchmark/) ·
+[**Demo video (90 s)**](https://uphash-network.github.io/curation-3dgs-benchmark/#demo) ·
 DOI: [10.1145/3829333.3847887](https://doi.org/10.1145/3829333.3847887)
 
 This repository contains (1) the evaluated frame-extraction tool and (2) the
@@ -15,6 +16,16 @@ abstract can be reproduced end to end.
 ```
 [video] -> extract_frames.py -> [images/ + colmap_run.sh] -> COLMAP -> 3DGS
 ```
+
+## Research demo
+
+[![Watch the 90-second research demo](docs/assets/research-demo-poster.jpg)](https://uphash-network.github.io/curation-3dgs-benchmark/#demo)
+
+[Watch on the project page](https://uphash-network.github.io/curation-3dgs-benchmark/#demo)
+or [download the MP4](docs/assets/research-demo-en-ja.mp4).
+The video is 1080p, silent, with English text and burned-in Japanese captions.
+It combines animated explanations with published comparison figures; the chair
+example is one selected successful held-out view, not the ten-scene average.
 
 ## Contents
 
